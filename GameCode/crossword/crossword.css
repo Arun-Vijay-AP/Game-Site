@@ -1,0 +1,71 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #5E63BA;
+    font-family: "Open Sans", sans-serif;
+}
+
+.container {
+    width: 80%;
+    padding: 20px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.crossword-header h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 2rem;
+}
+
+.crossword-game {
+    display: flex;
+    justify-content: space-between;
+}
+
+.crossword-grid {
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    grid-gap: 2px;
+    margin-right: 20px;
+}
+
+.crossword-grid input {
+    width: 40px;
+    height: 40px;
+    text-align: center;
+    font-size: 1.2rem;
+    border: 1px solid #ddd;
+}
+
+.clue-box {
+    width: 40%;
+}
+
+.clue-box h2 {
+    text-align: center;
+}
+
+.clue-box ul {
+    list-style: none;
+    padding: 0;
+}
+
+.reset-btn {
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    font-size: 1rem;
+    background-color: #5E63BA;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.reset-btn:hover {
+    background-color: #8286c9;
+}
